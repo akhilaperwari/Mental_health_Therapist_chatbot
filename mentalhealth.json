@@ -1,0 +1,381 @@
+{
+    "intents": [
+        {
+            "tag": "greetings",
+            "patterns": ["Hi","hi","Hello","hlo","hey","Hey","Holo"],
+            "responses": ["Hey! Welcome to our safe space for mental health support. How can I help you feel better today?"]
+        },
+        {
+            "tag": "stressed",
+            "patterns": [
+                "I am so stressed out",
+                "I am so stressed"
+            ],
+            "responses": [
+                "From 1 being the least stressed to 10 being the most stressed, where do you currently stand?"
+            ]
+        },
+        {
+            "tag": "scale_1",
+            "patterns": [
+                "1"
+            ],
+            "responses": [
+                "That's great to hear that you're feeling positive."
+            ]
+        },
+        {
+            "tag": "scale_2",
+            "patterns": [
+                "2"
+            ],
+            "responses": [
+                "Excellent! It's wonderful that you're feeling relatively calm. Remember to continue practicing self-care to maintain this positive state."
+            ]
+        },
+        {
+            "tag": "scale_3",
+            "patterns": [
+                "3"
+            ],
+            "responses": [
+                "Superb! It's excellent that you're feeling relatively calm. Stay committed to self-care to preserve this positive vibe."
+            ]
+        },
+		{
+            "tag": "stress_levels",
+            "patterns": [
+                "Even though my stress levels are low i still feel that i am holding lot stress","Even though my stress levels are low i am not feeling stress free "
+            ],
+            "responses": [
+                "I see. Even though your stress levels are relatively low, it's valid to feel overwhelmed at times. Let's work together to find ways to ease this burden. Would you be interested in trying some mindfulness exercises or stress management techniques?"
+            ]
+        },
+		{
+            "tag": "mindfulness_exercises",
+            "patterns": [
+                "Yes,i am interested in trying some mindfulness exercises or stress management techniques"
+            ],
+            "responses": [
+                "Excellent choice! Mindfulness exercises, such as meditation, progressive muscle relaxation,guided meditation,deep breathing, can significantly alleviate stress.","Wonderful! Engaging in regular physical activity, such as yoga or walking, can also be beneficial for reducing stress levels.","Fantastic! Another effective stress management technique is journaling. Writing down your thoughts and feelings can help you gain clarity and perspective.","Great decision! Additionally, practicing positive affirmations or visualization techniques can help shift your mindset and reduce stress. "
+            ]
+        },
+        {
+            "tag": "scale_4",
+            "patterns": [
+                "4"
+            ],
+            "responses": [
+                "It's okay to have days when you're not at your best.\nLet us play a funny game to make you feel better.\nNow let me ask you a funny question.\nIf you drop a white hat into the red sea, what does it become?"
+            ]
+        },
+        {
+            "tag": "scale_5",
+            "patterns": [
+                "5"
+            ],
+            "responses": [
+                "It's okay to have days when you're not at your best.\nLet us play a funny game to make you feel better.\nNow let me ask you a funny question.\nIf you drop a white hat into the red sea, what does it become?"
+            ]
+        },
+        {
+            "tag": "scale_6",
+            "patterns": [
+                "6"
+            ],
+            "responses": [
+                "It's okay to have days when you're not at your best.\nLet us play a funny game to make you feel better.\nNow let me ask you a funny question.\nIf you drop a white hat into the red sea, what does it become?"
+            ]
+        },
+        {
+            "tag": "red_white_blue_yellow",
+            "patterns": [
+                "red","white","green","yellow"
+            ],
+            "responses": [
+                "Well tried!. The answer is it becomes wet. But don't worry, hats can always dry out in the sun. Remember, even in the midst of life's mysteries, it's okay to find humor and joy in the little things.\nWould you like to answer some more questions?"
+            ]
+        },
+        {
+            "tag": "yes",
+            "patterns": [
+                "Yes","yes","y","Y"
+            ],
+            "responses": [
+                "What comes once in a minute, twice in a moment, but never in a thousand years?"
+            ]
+        },
+        {
+            "tag": "time",
+            "patterns": [
+                "Time","Seconds","Hours","Days","Weeks","Months","Years","Decades","Centuries","Millenniums"
+            ],
+            "responses": [
+                "letter M!.\nIt's a tricky little letter, always popping up in unexpected places! Just like life's little surprises, right."
+            ]
+        },
+        {
+            "tag": "scale_7",
+            "patterns": [
+                "7"
+            ],
+            "responses": [
+                "It sounds like you're going through a challenging time. Feeling quite stressed can be challenging.\nCan you elaborate on the type of stress you are going through, so that I can provide suggestions to help you manage your stress?"
+            ]
+        },
+        {
+            "tag": "scale_8",
+            "patterns": [
+                "8"
+            ],
+            "responses": [
+                "It sounds like you're going through a challenging time. Feeling quite stressed can be challenging.\nCan you elaborate on the type of stress you are going through, so that I can provide suggestions to help you manage your stress?"
+            ]
+        },
+        {
+            "tag": "scale_9",
+            "patterns": [
+                "9"
+            ],
+            "responses": [
+                "It sounds like you're going through a challenging time. Feeling quite stressed can be challenging.\nCan you elaborate on the type of stress you are going through, so that I can provide suggestions to help you manage your stress?"
+            ]
+        },
+        {
+            "tag": "scale_10",
+            "patterns": [
+                "10"
+            ],
+            "responses": [
+                "It sounds like you're going through a challenging time. Feeling quite stressed can be challenging.\nCan you elaborate on the type of stress you are going through, so that I can provide suggestions to help you manage your stress?"
+            ]
+        },
+        {
+            "tag": "work_related_stress",
+            "patterns": [
+                "Work related Stress","stress due to work"
+            ],
+            "responses": [
+                "I'm sorry to hear that you're experiencing work-related stress. It's a common challenge that many people face.\nHere are some suggestions:\n1) Set boundaries\n2) Take frequent breaks while working\n3) Travel on your weekends\n4) Seek support\n5) Manage your time"
+            ]
+        },
+        {
+            "tag": "come_out_of_stress",
+            "patterns": [
+                "Thank you i will try to follow your suggestion","Thank you,I hope i will surely come out of stress","I hope to become normal after following your suggestions"
+            ],
+            "responses": [
+                "You're welcome! I'm glad the suggestions were helpful for you. Remember, progress takes time, but with dedication and support, you're on the right path to managing your stress effectively.\nIf you have any questions or need further support, feel free to ask. I'm here to help."
+            ]
+        },
+        {
+            "tag": "more_stressed",
+            "patterns": [
+                "I am still feeling the same","Even after managing the things I feel the same","I feel more stressed out I am not able to manage","I'm struggling to cope with the stress, and it feels like I'm losing my grip.","I feel like I'm drowning in stress, and it's getting harder to stay afloat.","I'm at my breaking point with the stress, and it's becoming increasingly difficult to manage."
+            ],
+            "responses": [
+                "I'm sorry to hear that you're feeling overwhelmed by stress and finding it difficult to cope. It's essential to prioritize your mental health, especially when stress starts to feel unmanageable.\nI strongly encourage you to seek support from a mental health professional who can provide personalized assistance and guidance. Speaking with a therapist or counselor can offer valuable strategies and coping mechanisms to help you regain control and improve your well-being."
+            ]
+        },
+		{
+            "tag": "relationship_Stress",
+            "patterns": [
+                "I am facing lot of relationship Stress","Not able to handle the relationship stress","Lots of issues in relationship is leading me to stress"
+            ],
+            "responses": [
+                "Dealing with interpersonal conflicts can be tough. Remember, it's okay to feel this way, and you're not alone.\n Can you just take a minute and think of the best moment that you both had "
+            ]
+        },
+		{
+            "tag": "positive_memories",
+            "patterns": [
+                "Thank you for the suggestion. Thinking about positive memories with my friend/partner brings a smile to my face. One of the best moments we shared was when we stayed up all night talking and laughing until the sun came up. It reminded me of how strong our bond can be","It's hard to think about the good times when we're going through a rough patch, but I'll try. One of the best moments with my friend/partner was when they surprised me on my birthday with a thoughtful gift and heartfelt message. It showed me how much they care, despite our disagreements."
+            ],
+            "responses": [
+                "It sounds like you have some wonderful memories to hold onto. Reflecting on those moments can help bring some positivity into challenging times. If you're comfortable, sharing these memories with your friend/partner might help in resolving conflicts.","Thank you for sharing those heartfelt memories. It's clear that there's a strong connection between you and your friend/partner. Perhaps revisiting these moments together could serve as a reminder of the value in your relationship and help navigate through any current conflicts.","hose moments you shared sound truly special. Holding onto positive memories can provide comfort during difficult times. If you feel ready, expressing these sentiments to your friend/partner could be a step towards resolving conflicts and strengthening your bond."
+            ]
+        },
+        {
+            "tag": "best_times_with_partner",
+            "patterns": ["Now i feel very relaxed and happy,thank you for making me remember the best times i had with my partner/friend","Thank you so much for letting me know the importance of my partner"],
+            "responses": [ "That's wonderful to hear! I'm glad our conversation could bring some joy and relaxation to you. It's natural for conflicts to arise, but what's important is how we handle them. Apologizing and moving forward with understanding and forgiveness can lead to growth and deeper connections."]
+        },
+		{
+            "tag": "handle_relationship",
+            "patterns": [
+                "No, i am not able to be in the relation anymore.I am not able to handle this relationship stress anymore","I still feel overwhelmed by the relationship stress. Nothing seems to be getting better.","I've tried reflecting on the positive memories, but it's not helping much. The issues with my partner/friend are still weighing heavily on me","I don't know if I can forgive and move on from the conflicts we're facing. I feel stuck."
+            ],
+            "responses": [
+                "I understand that you're still finding it challenging to cope with the relationship stress. It's essential to acknowledge your feelings and give yourself time to process them. Have you considered seeking support from a trusted friend or a family member? Talking to someone who can provide a listening ear and offer unbiased advice might help you gain clarity and perspective on the situation."
+            ]
+        },
+		{
+            "tag": "feel_stuck",
+            "patterns": [
+                "I've talked to my friend/family member about the relationship stress, but I still feel stuck and uncertain about what to do next.","Even after seeking advice from my friend/family member, I'm struggling to find a solution to the relationship problems, and it's starting to affect my mental well-being."
+            ],
+            "responses": [
+                "I understand that you're still feeling overwhelmed despite reaching out to your friend or family member. It's okay to seek additional support when you're facing challenges like this. Talking to a professional counselor or therapist could provide you with new perspectives and coping strategies to help navigate through this tough time.","Even though you've talked to someone close to you, it's clear that you're still struggling with the relationship stress. Seeking support from a counselor or therapist who specializes in relationship issues could provide you with tailored strategies to manage your emotions and improve communication in your relationships. You don't have to face this alone."
+            ]
+        },
+		{
+            "tag": "meet_professional",
+            "patterns": [
+                "Thank you for the suggestion,I will definitely meet the professional for the better result"
+            ],
+            "responses": [
+                "You're welcome! I'm glad to hear that you're open to meeting with a professional. Taking this step shows courage and a commitment to your well-being. Remember, reaching out for support is a positive choice, and it can lead to meaningful progress and growth."
+            ]
+        },
+		{
+            "tag": "deadlines_stress",
+            "patterns": [
+                "stress due to work deadlines in the office"
+            ],
+            "responses": [
+               "When facing tight deadlines, it's important to prioritize tasks and break them down into smaller, manageable steps. Remember, you've overcome challenges like this before, and you have the skills and resilience to succeed. Take deep breaths, stay focused, and tackle one task at a time. You've got this!","Exams can be stressful, but they're also opportunities to demonstrate your knowledge and growth. Remember to prioritize self-care during this time, including getting enough rest, eating well, and staying hydrated. Create a study schedule that allows for breaks and relaxation, and don't forget to reach out for support if you need it. You've put in the hard work, and you're capable of achieving great results!","Interpersonal conflicts can be challenging, but they also provide opportunities for growth and understanding. When facing conflicts, try to approach them with empathy, active listening, and open communication. Focus on finding common ground and working towards resolution rather than placing blame. Remember, conflicts are temporary obstacles that can be overcome with patience, understanding, and a willingness to compromise."
+            ]
+        },
+        {
+            "tag": "exams_stress",
+            "patterns": [
+                "stress due to exams"
+            ],
+            "responses": [
+               "It's completely normal to feel stressed about exams, but remember, you're capable of overcoming challenges. Take a deep breath and focus on one step at a time. You've got this!"
+            ]
+        },
+        {
+            "tag": "conflicts_stress",
+            "patterns": [
+                "stress due to conflicts with my friends"
+            ],
+            "responses": [
+               "Friendship conflicts can be tough, but they also provide opportunities for growth and understanding. Remember to communicate openly and listen empathetically."
+            ]
+        },
+		{
+            "tag": "deadlines_exams_conflicts_stresses",
+            "patterns": [
+                "Thank you for the encouraging words and helpful tips for deadlines,exams,conflicts stresses. I'll try to implement them and stay positive.","I appreciate your advice. I'll do my best to follow it and keep pushing forward.","Your suggestions make sense. I'll work on prioritizing tasks and approaching conflicts with a more positive mindset.","It's reassuring to know that I'm not alone in facing these challenges. I'll take your advice to heart and keep striving for progress."
+            ],
+            "responses": [
+                "That's great to hear! Remember, you're capable of overcoming these challenges. If you ever need more support or guidance, feel free to come back anytime. We're here for you."
+            ]
+        },
+		{
+            "tag": "financial_stress",
+            "patterns": [
+                "stress due to financial issues"
+            ],
+            "responses": [
+                "Facing financial challenges can be daunting, but it's important to stay positive and proactive.\n Here are a few steps you can take to manage your financial stress and work towards a brighter future:\n 1)Create a budget to track your expenses and prioritize your spending.\n2)Look for opportunities to increase your income, such as taking on freelance work or exploring new job opportunities. \n 3)Explore options for financial assistance or counseling in your community.\n 4)Focus on what you can control and take small steps towards financial stability each day. Remember, every little effort counts towards your financial well-being."
+            ]
+        },
+		{
+            "tag": "financial_stress_suggestion",
+            "patterns": ["Thank you for your suggestions,i will try to improve my financial status"],
+            "responses": ["You're welcome! Taking steps to improve your financial situation is a positive move. Remember to stay focused and take things one step at a time. If you ever need more advice or support along the way, don't hesitate to reach out. You're capable of achieving your financial goals!"]
+        },
+        {
+            "tag": "I_am_depressed",
+            "patterns": ["I am depressed", "I am in depression","I am suffering from depression"],
+            "responses": ["Have you been diagnosed with depression before? If so, how would you rate your current symptoms compared to previous experiences?"]
+        },
+        {
+            "tag": "I_have_struggled",
+            "patterns": ["Yes, I have been diagnosed with depression before", "I have had depression in the past","I have dealt with depression before","I have struggled with depression in the past"],
+            "responses": ["I'm sorry to hear that you've been diagnosed with depression before,it sounds like you've been through a lot.Can you tell me more about what led to your diagnosis and how you've been feeling lately?"]
+        },
+        {
+            "tag": "worthless",
+            "patterns": ["I always end up feeling worthless and undeserving.", "It's like no matter what I achieve, I still feel fundamentally worthless.","It's exhausting to constantly fight against feelings of worthlessness"],
+            "responses": [" It sounds like you're going through a difficult time. Remember, your worth isn't defined by your feelings. You deserve to feel valued and loved. Is there anything specific that's been triggering these feelings for you?"]
+        },
+        {
+            "tag": "succeed",
+            "patterns": ["When I see others succeeding, it makes me feel like I'm failing. It's like no matter what I do, I can't measure up to them.", "Seeing others succeed makes me doubt myself. It's like I'm constantly reminded of all the things I haven't achieved."],
+            "responses": [" It's important to remember that everyone's journey is different, and comparing yourself to others isn't always fair or accurate. Instead of focusing on what you haven't achieved, try to celebrate your own accomplishments, no matter how small they may seem.\n Can you just take a minute and try to remember your stregths,achievements,talents and let me know once you are done"]
+        },
+        {
+            "tag": "am_done",
+            "patterns": ["Yes,I am done", "Yes,I have recollected all my achievements and talents"],
+            "responses": ["Can you share all the recollected achievements and talents with me?"]
+        },
+        {
+            "tag": "till_now",
+            "patterns": ["these are the achievements,talents that i have got till now"],
+            "responses": ["I'm glad to hear that you've taken a moment to reflect. Remember, you have unique strengths, talents, and achievements that make you who you are. Celebrating these qualities can help boost your confidence and self-worth. Whenever you're ready, I'm here to support you further. Feel free to share anything you'd like to celebrate or discuss."]
+        },
+        {
+            "tag": "breakup",
+            "patterns": ["I went through a breakup a few months ago, and I can't seem to shake off the feelings of heartbreak and loneliness.", "Recently i had a breakup"],
+            "responses": [" Breakups can be incredibly difficult and it's completely normal to feel this way. It's important to give yourself time to heal and process your emotions.It seems like you have not disccussed about this to anyone and want to speak your heart out,please feel free to speak out everything about your breakup"]
+        },
+        {
+            "tag": "my_reason",
+            "patterns": ["This is my reason", "reason"],
+            "responses": ["Thank you for sharing your experience with me. Breakups can be incredibly challenging, but it's important to remember that you have the strength within you to overcome this difficult time. While it's natural to feel sad and lost right now, it's also an opportunity for growth and self-discovery."]
+        },
+        {
+            "tag": "difficult_to_forget",
+            "patterns": ["Thanks for motivating me,but its difficult to forget the person and the memories with them."],
+            "responses": ["I understand that it's difficult to forget the person and the memories you shared together.While you may not be able to erase those memories, with time, they can become less painful and hold less power over you. In the meantime, focus on taking care of yourself and finding healthy ways to cope with your feelings.Would you like to follow some suggestions to feel more better?"]
+        },
+        {
+            "tag": "some_suggestions",
+            "patterns": ["yes,give me some suggestions"],
+            "responses": ["One helpful way to start moving forward is by reminding yourself that the other person may be missing out on the wonderful qualities you have to offer. Additionally, consider the expectations your family has for you, which can serve as a source of motivation and encouragement during this challenging time"]
+        },
+        {
+            "tag": "thank_you_for_suggestion",
+            "patterns": ["Thank you for the suggestion. I'll try to keep that perspective in mind as I work through this difficult time."],
+            "responses": ["You're welcome! Remember, healing from a breakup takes time, and it's okay to take things one step at a time.Here are some more suggestions:\n1)Setting long term goals\n 2)Avoid constant thinking of breakup\n 3)Be away from negative thinking and negative people\n 4)Practice mindful exercises\n 5)Keep yourself busy."]
+        },
+        {
+            "tag": "first_time",
+            "patterns": ["No, this is the first time i am undergoing depression", "No,this is the first time me being depressed"],
+            "responses": ["I understand that experiencing depression for the first time can be overwhelming and confusing. It's important to know that you're not alone, and it's brave of you to acknowledge what you're going through.an you tell me more about what led to your diagnosis and how you've been feeling lately?"]
+        },
+        {
+            "tag": "still_feeling_depressed",
+            "patterns": ["I am still feeling depressed", "I am still not able to come out from feeling of depression","I am still in depression"],
+            "responses": ["I hear you. It's tough when those feelings of depression linger despite our best efforts. Remember, it's okay to ask for help when things feel overwhelming. Talking to a mental health professional, like a therapist or counselor, can provide valuable support and guidance tailored to your specific needs"]
+        },
+        {
+            "tag": "recover",
+            "patterns": ["Can people with mental illness recover?", "Is it possible to recover from mental illness"],
+            "responses": ["When healing from mental illness, early identification and treatment are of vital importance. Based on the nature of the illness, there are a range of effective treatments available. For any type of treatment, it is essential that the person affected is proactive and fully engaged in their own recovery process. Many people with mental illnesses who are diagnosed and treated respond well, although some might experience a return of symptoms. Even in such cases, with careful monitoring and management of the disorder, it is still quite possible to live a fulfilled and productive life."]
+        },
+        {
+            "tag": "steps",
+            "patterns": ["I know someone who appears to have such symptoms?", "What are the steps to be followed in case of symptoms"],
+            "responses": ["Although this website cannot substitute for professional advice, we encourage those with symptoms to talk to their friends and family members and seek the counsel of a mental health professional. The sooner the mental health condition is identified and treated, the sooner they can get on the path to recovery. If you know someone who is having problems, don't assume that the issue will resolve itself. Let them know that you care about them, and that there are treatment options available that will help them heal. Speak with a mental health professional or counselor if you think your friend or family member is experiencing the symptoms of a mental health condition. If the affected loved one knows that you support them, they will be more likely to seek out help."]
+        },
+        {
+            "tag": "find_help",
+            "patterns": ["How to find mental health professional for myself", "How to find mental health professional?"],
+            "responses": ["Feeling comfortable with the professional you or your child is working with is critical to the success of the treatment. Finding the professional who best fits your needs may require research. Start by searching for providers in your area."]
+        },
+        {
+            "tag": "treatement_options",
+            "patterns": ["What treatment options are available?", "How can one recover?"],
+            "responses": ["Just as there are different types of medications for physical illness, different treatment options are available for individuals with mental illness. Treatment works differently for different people. It is important to find what works best for you or your child."]
+        },
+        {
+            "tag": "treatment_tips",
+            "patterns": ["How to become involved in treatment?", "What should I keep in mind if I begin treatment?"],
+            "responses": ["Since beginning treatment is a big step for individuals and families, it can be very overwhelming."]
+        },
+        {
+            "tag": "professional_types",
+            "patterns": ["What is the difference between mental health professionals?", "What are the different types of mental health professionals present?"],
+            "responses": ["There are many types of mental health professionals. The variety of providers and their services may be confusing. Each has various levels of education, training, and may have different areas of expertise. Finding the professional who best fits your needs may require some research."]
+        },
+        {
+            "tag": "right_professional",
+            "patterns": ["How can I find a mental health professional right for myself?", "How to find the right mental health professional?"],
+            "responses": ["Feeling comfortable with the professional you or your child is working with is critical to the success of your treatment. Finding the professional who best fits your needs may require some research."]
+        }
+    ]
+}
